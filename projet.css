@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Sixtyfour&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Pixelify+Sans:wght@400..700&display=swap');
+
+
+section
+{
+text-align: center;
+color: rgb(250, 250, 252);
+}
+body
+{
+background-image: url("background_acceuil.gif");
+background-attachment: fixed;
+background-size: cover;
+}
+.titre_1,p{
+     font-family: "Sixtyfour", sans-serif;
+     -webkit-text-stroke: 1.5px rgb(153, 27, 179);
+     animation: colorShift 5s infinite;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "BLED" 0,
+    "SCAN" 0;
+}
+h1{
+  color: white;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+h3,.c_quoi_h3{
+  color: yellow;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.ecole_image {
+    display: flex;
+    justify-content: center;
+    gap:500px;               
+    align-items: center; 
+}
+
+.lien_image {
+    width: 250px;              
+    transition: transform 0.3s ease;
+    cursor: pointer;           
+}
+
+.lien_image:hover {
+    transform: scale(1.1);     
+}
+.barre_option{
+    position: fixed;         
+    bottom: 0;
+    background-color: rgb(213, 1, 255);
+    left: 0;
+    width: 100%;              
+    padding: 5px 0;
+    display: flex;
+    justify-content: center; 
+    gap:250px;
+    font-size: 20px; 
+
+}
+
+.form-contact {
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    margin: 40px auto;
+    gap: 12px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size:30%;
+}
+
+.form-contact label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.form-contact input,
+.form-contact textarea {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    transition: 0.3s;
+}
+
+.form-contact input:focus,
+.form-contact textarea:focus {
+    border-color: #00aaff;
+    outline: none;
+    box-shadow: 0 0 5px #00aaff;
+}
+
+.form-contact button {
+    padding: 12px;
+    background-color: #00aaff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-contact button:hover {
+    background-color: #0088cc;
+    transform: scale(1.05);
+}
+
+.taille{
+  font-size: 35px;
+  text-align: center;
+   font-family: "Sixtyfour", sans-serif;
+     -webkit-text-stroke: 1.5px rgb(153, 27, 179);
+     animation: colorShift 5s infinite;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "BLED" 0,
+    "SCAN" 0;
+}
+
+.Contacter
+{
+background-image: url("Contacter.gif");
+background-attachment: fixed;
+background-size: cover;}
+
+.class {
+    font-weight: bold;
+    font-size:45px; 
+    color: white; 
+}
+
+.CV{
+background-image: url("CV.gif");
+background-attachment: fixed;
+background-size: cover;
+}
+
+.VT{
+background-image: url("VT.gif");
+background-attachment: fixed;
+background-size: cover;
+}
+
+.Projet{
+background-image: url("Projet.gif");
+background-attachment: fixed;
+background-size: cover;
+}
+
+.centre{
+  text-align: center;
+  font-size: 50px;
+  text-align: center;
+  color: white;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  align-items: center;
+}
+
+
+.c_quoi_2{
+  font-size: 50px;
+  font-weight: italic;
+  text-align: center;
+  color: white;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+
+.BOUton {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #d9b99b;           
+    color: #3b2f2f;
+    font-family: "Press Start 2P", monospace;  
+    font-size: 14px;
+    text-decoration: none;
+    border: 4px solid #3b2f2f;           
+    box-shadow: 
+        0 0 0 4px #f1e1d0,
+        0 0 0 8px #3b2f2f;              
+    transition: transform 0.15s ease;
+     margin: 0 20px;  
+}
+
+.BOUton:hover {
+    background-color: #e7cbb1;         
+    transform: translateY(-3px);        
+}
+.BOUton-container {
+    text-align: center;        
+}
+
+.lien_1{            
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+    justify-content: center;              
+    align-items: center;
+    transition: transform 0.3s ease;
+    background-color: #f0f0f0; 
+    padding:2px;             
+    border-radius: 10px;
+}
+
+.lien_1:hover {
+    transform: scale(1.1);
+}
+.lien_2{            
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+    justify-content: center;              
+    align-items: center;
+    transition: transform 0.3s ease;
+    background-color: #f0f0f0; 
+    padding:2px;             
+    border-radius: 10px;
+}
+.lien_2:hover {
+    transform: scale(1.1);
+}
+
+.lien_3 {            
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+    justify-content: center;              
+    align-items: center;
+    transition: transform 0.3s ease;
+    background-color: #f0f0f0; 
+    padding:2px;             
+    border-radius: 10px;
+}
+.lien_:hover {
+    transform: scale(1.1);}
+
+
+
+@keyframes colorShift {
+      0% {
+        color: #991bb3;
+        -webkit-text-stroke-color: #cf36ee;
+      }
+      25% {
+        color: #cf36ee;
+        -webkit-text-stroke-color: #545ef6;
+      }
+      50% {
+        color: #545ef6;
+        -webkit-text-stroke-color: #00ccff;
+      }
+      75% {
+        color: #00ccff;
+        -webkit-text-stroke-color: #31f4a3;
+      }
+      100% {
+        color: #31f4a3;
+        -webkit-text-stroke-color: #c939e5;
+      }
+    }
